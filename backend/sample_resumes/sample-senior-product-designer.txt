@@ -1,0 +1,24 @@
+Alex Morgan
+Senior Product Designer
+alex.morgan@nexora.ai | +1 (415) 555-0184 | New York, NY
+
+SUMMARY
+Strategic Senior Product Designer with 7+ years of experience crafting B2B SaaS platforms, scalable design systems, and research-driven AI workflows that boost user activation and retention.
+
+EXPERIENCE
+Senior Product Designer | Arc Systems | 2021 — Present
+- Led end-to-end product design across three core SaaS workflows, increasing new-user activation by 24% across 140,000+ monthly active users.
+- Architected and governed a multi-brand Figma Design System with 120+ accessible WCAG AA components, cutting UI engineering handoff time by 35%.
+- Partnered with PM and ML teams to prototype AI-assisted onboarding flows through 40+ moderated UX research sessions.
+Product Designer | Northstar Labs | 2018 — 2021
+- Redesigned enterprise analytics dashboards used by 80,000+ customers, reducing support tickets by 31%.
+- Established weekly usability testing and A/B experimentation cadence with data analysts, improving feature adoption by 19%.
+
+PROJECTS
+- Arc Design Token Pipeline: Automated Figma-to-React token synchronization reducing visual regressions by 42%.
+
+EDUCATION
+BFA, Graphic & Interaction Design | Rhode Island School of Design | 2017
+
+SKILLS
+Product Design, Figma, Design Systems, UX Research, Prototyping, Accessibility, Data Analysis, Cross-Functional Leadership, HTML/CSS

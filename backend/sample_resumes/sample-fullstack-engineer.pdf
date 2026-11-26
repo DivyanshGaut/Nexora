@@ -1,0 +1,70 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3390 >>
+stream
+BT /F2 18 Tf 0.150 0.220 0.300 rg 1 0 0 1 54 748 Tm (AARAV MEHTA) Tj ET
+BT /F2 11 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 726 Tm (Senior Full-Stack Software Engineer) Tj ET
+BT /F1 9 Tf 0.400 0.480 0.550 rg 1 0 0 1 54 711 Tm (aarav.mehta@nexora.ai  |  +1 \(206\) 555-0142  |  Seattle, WA) Tj ET
+q 0.320 0.430 0.510 RG 1.4 w 54 702 m 558 702 l S Q
+BT /F2 10 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 682 Tm (PROFESSIONAL SUMMARY) Tj ET
+q 0.860 0.900 0.930 RG 0.7 w 54 673 m 558 673 l S Q
+BT /F1 10 Tf 0.220 0.270 0.330 rg 1 0 0 1 54 659 Tm (Senior Full-Stack Software Engineer with 6+ years of experience architecting high-) Tj ET
+BT /F1 10 Tf 0.220 0.270 0.330 rg 1 0 0 1 54 645 Tm (throughput TypeScript, React, Python, and PostgreSQL web platforms serving millions of) Tj ET
+BT /F1 10 Tf 0.220 0.270 0.330 rg 1 0 0 1 54 631 Tm (daily API requests.) Tj ET
+BT /F2 10 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 611 Tm (EXPERIENCE) Tj ET
+q 0.860 0.900 0.930 RG 0.7 w 54 602 m 558 602 l S Q
+BT /F2 10 Tf 0.150 0.220 0.300 rg 1 0 0 1 54 588 Tm (Senior Software Engineer - CloudPulse Technologies \(2022 - Present\)) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 574 Tm (* Engineered distributed billing and telemetry microservices in Python and Node.js) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 561 Tm (handling 18,000 requests/sec at 99.98% uptime.) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 548 Tm (* Migrated legacy dashboard to React, TypeScript, and Next.js with edge caching,) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 535 Tm (reducing p95 page load latency by 48%.) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 522 Tm (* Automated CI/CD pipelines with Docker, Kubernetes, and GitHub Actions, shrinking) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 509 Tm (deployment cycle time from 45 minutes to 6 minutes.) Tj ET
+BT /F2 10 Tf 0.150 0.220 0.300 rg 1 0 0 1 54 492 Tm (Software Engineer - FinEdge Systems \(2019 - 2022\)) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 478 Tm (* Built REST APIs and PostgreSQL query optimizations that cut financial reconciliation) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 465 Tm (batch times by 62%.) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 452 Tm (* Mentored 5 junior engineers through code reviews and comprehensive Jest/Pytest) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 439 Tm (integration suites achieving 91% coverage.) Tj ET
+BT /F2 10 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 416 Tm (KEY PROJECTS) Tj ET
+q 0.860 0.900 0.930 RG 0.7 w 54 407 m 558 407 l S Q
+BT /F2 10 Tf 0.150 0.220 0.300 rg 1 0 0 1 54 393 Tm (PulseStream Real-time Query Engine) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 380 Tm (Open-source WebSocket + Redis analytics aggregator with 1.4k GitHub stars.) Tj ET
+BT /F2 10 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 361 Tm (EDUCATION) Tj ET
+q 0.860 0.900 0.930 RG 0.7 w 54 352 m 558 352 l S Q
+BT /F1 10 Tf 0.180 0.240 0.310 rg 1 0 0 1 54 338 Tm (B.Tech, Computer Science & Engineering - IIIT Hyderabad - 2019) Tj ET
+BT /F2 10 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 318 Tm (CORE SKILLS) Tj ET
+q 0.860 0.900 0.930 RG 0.7 w 54 309 m 558 309 l S Q
+BT /F1 9 Tf 0.220 0.280 0.350 rg 1 0 0 1 54 295 Tm (TypeScript | React | Next.js | Python | Node.js | PostgreSQL | REST APIs | Docker |) Tj ET
+BT /F1 9 Tf 0.220 0.280 0.350 rg 1 0 0 1 54 281 Tm (Kubernetes | AWS | System Design | Testing | CI/CD) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3844
+%%EOF

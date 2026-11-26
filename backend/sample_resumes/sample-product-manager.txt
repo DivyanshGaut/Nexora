@@ -1,0 +1,24 @@
+Marcus Chen
+Senior Technical Product Manager
+marcus.chen@nexora.ai | +1 (512) 555-0136 | Austin, TX
+
+SUMMARY
+Outcome-driven Technical Product Manager with 6+ years leading AI-enabled developer platforms, cross-functional engineering squads, and B2B monetization initiatives.
+
+EXPERIENCE
+Senior Product Manager | RelayPlatform | 2021 — Present
+- Launched AI Copilot workflow assistant from 0-to-1, reaching $4.8M ARR and 68% weekly active adoption within 9 months.
+- Defined quarterly product strategy, PRDs, and SQL KPI dashboards for 3 engineering squads (22 engineers & designers).
+- Spearheaded enterprise SSO and compliance roadmap unlocking 19 Fortune 500 contracts.
+Product Manager | StackPilot | 2019 — 2021
+- Revamped self-serve developer onboarding using A/B experiments, boosting free-to-paid conversion by 27%.
+- Conducted 100+ customer discovery interviews to prioritize API observability features.
+
+PROJECTS
+- AI Feature Evaluation Playbook: Standardized precision/recall and user-trust gates for AI product launches.
+
+EDUCATION
+MBA, Technology Management | University of Texas at Austin | 2019
+
+SKILLS
+Product Strategy, Product Management, SQL, Data Analysis, A/B Testing, Agile, Go-to-Market, LLMs, Cross-Functional Leadership, UX Research

@@ -1,0 +1,12 @@
+{
+  "name": "nexora-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "python backend/app.py",
+    "build": "npm --prefix frontend run build",
+    "typecheck": "npm --prefix frontend run typecheck",
+    "test:backend": "python -m unittest backend/test_api.py -v"
+  }
+}

@@ -1,0 +1,24 @@
+Elena Rostova
+Senior Product Data Analyst
+elena.rostova@nexora.ai | +1 (312) 555-0171 | Chicago, IL
+
+SUMMARY
+Analytical Senior Product Data Analyst with 5+ years turning behavioral telemetry, SQL warehouses, and A/B experimentation into measurable revenue and retention growth.
+
+EXPERIENCE
+Senior Data Analyst | MetricFlow | 2021 — Present
+- Owned product funnel analytics and experimentation across 1.2M MAU, identifying onboarding friction whose fix lifted Day-30 retention by 14%.
+- Modeled 45+ modular dbt data pipelines in Snowflake and built self-serve Tableau & Looker dashboards saving 18 hours/week for leadership.
+- Designed causal inference pricing experiments generating $2.4M in incremental ARR.
+Data Analyst | RetailPulse | 2019 — 2021
+- Automated Python and Pandas cohort reporting scripts reducing monthly close analysis time by 70%.
+- Partnered with marketing to optimize attribution modeling, improving ROAS by 22%.
+
+PROJECTS
+- Self-Serve Experimentation Calculator: Internal Bayesian sample-size and power diagnostics portal.
+
+EDUCATION
+B.S., Statistics & Data Science | University of Illinois Urbana-Champaign | 2019
+
+SKILLS
+SQL, Python, Pandas, Data Analysis, A/B Testing, Snowflake, dbt, Tableau, Looker, Statistics, Data Storytelling

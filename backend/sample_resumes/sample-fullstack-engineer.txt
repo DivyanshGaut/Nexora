@@ -1,0 +1,24 @@
+Aarav Mehta
+Senior Full-Stack Software Engineer
+aarav.mehta@nexora.ai | +1 (206) 555-0142 | Seattle, WA
+
+SUMMARY
+Senior Full-Stack Software Engineer with 6+ years of experience architecting high-throughput TypeScript, React, Python, and PostgreSQL web platforms serving millions of daily API requests.
+
+EXPERIENCE
+Senior Software Engineer | CloudPulse Technologies | 2022 — Present
+- Engineered distributed billing and telemetry microservices in Python and Node.js handling 18,000 requests/sec at 99.98% uptime.
+- Migrated legacy dashboard to React, TypeScript, and Next.js with edge caching, reducing p95 page load latency by 48%.
+- Automated CI/CD pipelines with Docker, Kubernetes, and GitHub Actions, shrinking deployment cycle time from 45 minutes to 6 minutes.
+Software Engineer | FinEdge Systems | 2019 — 2022
+- Built REST APIs and PostgreSQL query optimizations that cut financial reconciliation batch times by 62%.
+- Mentored 5 junior engineers through code reviews and comprehensive Jest/Pytest integration suites achieving 91% coverage.
+
+PROJECTS
+- PulseStream Real-time Query Engine: Open-source WebSocket + Redis analytics aggregator with 1.4k GitHub stars.
+
+EDUCATION
+B.Tech, Computer Science & Engineering | IIIT Hyderabad | 2019
+
+SKILLS
+TypeScript, React, Next.js, Python, Node.js, PostgreSQL, REST APIs, Docker, Kubernetes, AWS, System Design, Testing, CI/CD

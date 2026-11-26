@@ -1,0 +1,67 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 3090 >>
+stream
+BT /F2 18 Tf 0.150 0.220 0.300 rg 1 0 0 1 54 748 Tm (ELENA ROSTOVA) Tj ET
+BT /F2 11 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 726 Tm (Senior Product Data Analyst) Tj ET
+BT /F1 9 Tf 0.400 0.480 0.550 rg 1 0 0 1 54 711 Tm (elena.rostova@nexora.ai  |  +1 \(312\) 555-0171  |  Chicago, IL) Tj ET
+q 0.320 0.430 0.510 RG 1.4 w 54 702 m 558 702 l S Q
+BT /F2 10 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 682 Tm (PROFESSIONAL SUMMARY) Tj ET
+q 0.860 0.900 0.930 RG 0.7 w 54 673 m 558 673 l S Q
+BT /F1 10 Tf 0.220 0.270 0.330 rg 1 0 0 1 54 659 Tm (Analytical Senior Product Data Analyst with 5+ years turning behavioral telemetry, SQL) Tj ET
+BT /F1 10 Tf 0.220 0.270 0.330 rg 1 0 0 1 54 645 Tm (warehouses, and A/B experimentation into measurable revenue and retention growth.) Tj ET
+BT /F2 10 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 625 Tm (EXPERIENCE) Tj ET
+q 0.860 0.900 0.930 RG 0.7 w 54 616 m 558 616 l S Q
+BT /F2 10 Tf 0.150 0.220 0.300 rg 1 0 0 1 54 602 Tm (Senior Data Analyst - MetricFlow \(2021 - Present\)) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 588 Tm (* Owned product funnel analytics and experimentation across 1.2M MAU, identifying) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 575 Tm (onboarding friction whose fix lifted Day-30 retention by 14%.) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 562 Tm (* Modeled 45+ modular dbt data pipelines in Snowflake and built self-serve Tableau &) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 549 Tm (Looker dashboards saving 18 hours/week for leadership.) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 536 Tm (* Designed causal inference pricing experiments generating $2.4M in incremental ARR.) Tj ET
+BT /F2 10 Tf 0.150 0.220 0.300 rg 1 0 0 1 54 519 Tm (Data Analyst - RetailPulse \(2019 - 2021\)) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 505 Tm (* Automated Python and Pandas cohort reporting scripts reducing monthly close analysis) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 492 Tm (time by 70%.) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 479 Tm (* Partnered with marketing to optimize attribution modeling, improving ROAS by 22%.) Tj ET
+BT /F2 10 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 456 Tm (KEY PROJECTS) Tj ET
+q 0.860 0.900 0.930 RG 0.7 w 54 447 m 558 447 l S Q
+BT /F2 10 Tf 0.150 0.220 0.300 rg 1 0 0 1 54 433 Tm (Self-Serve Experimentation Calculator) Tj ET
+BT /F1 9 Tf 0.250 0.310 0.380 rg 1 0 0 1 64 420 Tm (Internal Bayesian sample-size and power diagnostics portal.) Tj ET
+BT /F2 10 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 401 Tm (EDUCATION) Tj ET
+q 0.860 0.900 0.930 RG 0.7 w 54 392 m 558 392 l S Q
+BT /F1 10 Tf 0.180 0.240 0.310 rg 1 0 0 1 54 378 Tm (B.S., Statistics & Data Science - University of Illinois Urbana-Champaign - 2019) Tj ET
+BT /F2 10 Tf 0.320 0.430 0.510 rg 1 0 0 1 54 358 Tm (CORE SKILLS) Tj ET
+q 0.860 0.900 0.930 RG 0.7 w 54 349 m 558 349 l S Q
+BT /F1 9 Tf 0.220 0.280 0.350 rg 1 0 0 1 54 335 Tm (SQL | Python | Pandas | Data Analysis | A/B Testing | Snowflake | dbt | Tableau | Looker |) Tj ET
+BT /F1 9 Tf 0.220 0.280 0.350 rg 1 0 0 1 54 321 Tm (Statistics | Data Storytelling) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000000266 00000 n 
+0000000402 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3544
+%%EOF

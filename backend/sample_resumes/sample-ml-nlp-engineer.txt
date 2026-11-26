@@ -1,0 +1,24 @@
+Priya Sharma
+Senior NLP & Machine Learning Engineer
+priya.sharma@nexora.ai | +1 (650) 555-0199 | San Francisco, CA
+
+SUMMARY
+Applied Machine Learning & NLP Engineer with 5+ years of production experience building transformer models, RAG pipelines, semantic search, and low-latency LLM evaluation systems.
+
+EXPERIENCE
+Machine Learning Engineer II | Vectra AI | 2022 — Present
+- Architected hybrid BM25 + dense vector RAG retrieval pipeline in Python and PyTorch, improving answer precision by 29% across 4M enterprise documents.
+- Fine-tuned compact DeBERTa and RoBERTa classifiers for multi-label document routing, reducing GPU inference costs by $140k annually.
+- Deployed FastAPI model-serving endpoints on Docker and AWS ECS with automated MLOps drift monitoring.
+NLP Data Scientist | InsightGrid | 2020 — 2022
+- Built custom SpaCy named-entity recognition and TextRank summarization pipelines processing 250,000+ customer transcripts weekly.
+- Reduced false-positive intent routing errors by 34% via Scikit-learn ensemble calibration.
+
+PROJECTS
+- EvalBench-RAG: Automated groundedness and hallucination benchmark suite for enterprise LLM retrieval.
+
+EDUCATION
+M.S., Computer Science (NLP Track) | Georgia Institute of Technology | 2020
+
+SKILLS
+Python, NLP, PyTorch, Transformers, LLMs, RAG, Scikit-learn, SpaCy, LangChain, FastAPI, Docker, MLOps, SQL, AWS
